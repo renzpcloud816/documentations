@@ -26,7 +26,9 @@
 <summary><strong>📸 <u>View Screenshots</u></strong></summary>
 <br>
 
-![Schema Settings Screenshot](screenshots/schema.png)
+<img width="1918" height="1636" alt="image" src="https://github.com/user-attachments/assets/d6fd9c16-a668-46b9-b996-34d0c2ba052b" />
+<img width="1388" height="753" alt="image" src="https://github.com/user-attachments/assets/fc64cc54-083b-47a6-baec-10d1391a1f39" />
+
 
 </details>
 
