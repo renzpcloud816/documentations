@@ -47,7 +47,8 @@
 <summary><strong>📸 <u>View Screenshots</u></strong></summary>
 <br>
 
-![Phone Numbers Settings Screenshot](screenshots/phone-numbers.png)
+<img width="1887" height="572" alt="image" src="https://github.com/user-attachments/assets/584c9ec3-54be-464c-82f4-d2b0c6c15264" />
+
 
 </details>
 
