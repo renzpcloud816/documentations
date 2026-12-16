@@ -42,9 +42,6 @@
 [firm-name]
 ```
 
-> [!CAUTION]
-> **Migration Risk:** Replace these shortcodes with a custom PHP snippet *before* disabling the plugin, otherwise raw shortcode text will appear on the frontend.
-
 <details>
 <summary><strong>📸 <u>View Screenshots</u></strong></summary>
 <br>
@@ -58,9 +55,6 @@
 ### 3. Social Scripts
 - **What it does:** Injects header/footer tracking scripts and outputs social sharing images (`og:image` / `twitter:image`).
 - **Alternative:** **HFCM** (header/footer scripts) + **Yoast SEO** (social sharing images).
-
-> [!TIP]
-> **Easiest Deprecation:** This is the least-used feature in the plugin and can be safely replaced right away using HFCM and Yoast SEO.
 
 <details>
 <summary><strong>📸 <u>View Screenshots</u></strong></summary>
@@ -95,9 +89,6 @@
 - **What it does:** Outputs `Product` JSON-LD schema containing `ratingValue` and `reviewCount` globally or by location silo.
 - **Alternative:** **Business Reviews Bundle by RichPlugins**
 
-> [!IMPORTANT]
-> **SEO Guideline Note:** When migrating to Business Reviews Bundle, keep Rich Snippets schema disabled site-wide to comply with Google's structured data guidelines.
-
 <details>
 <summary><strong>📸 <u>View Screenshots</u></strong></summary>
 <br>
@@ -111,9 +102,6 @@
 ### 6. Related Translation
 - **What it does:** Connects a page to its translated counterpart (e.g., English ↔ Spanish), outputs `<link rel="alternate" hreflang="...">` tags in `<head>`, and powers the header language switcher.
 - **Alternative:** **WPML** *(requires site restructuring)*.
-
-> [!WARNING]
-> **Theme Dependency:** Check your active theme's `header.php` for `tseg_get_translation_link_data()` and update the header language switcher before disabling this module.
 
 <details>
 <summary><strong>📸 <u>View Screenshots</u></strong></summary>
