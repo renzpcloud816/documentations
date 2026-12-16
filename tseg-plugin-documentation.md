@@ -1,7 +1,5 @@
 # TSEG Plugin — Feature Overview & Alternatives
 
-<img width="161" height="222" alt="image" src="https://github.com/user-attachments/assets/aaf87f11-b168-49d5-a293-20ce6de6914a" />
-
 ## Quick-Reference Summary
 
 | Feature | Brief Description | Recommended Alternative |
@@ -12,6 +10,9 @@
 | **Table of Contents** | Generates an accordion TOC from `H2`/`H3` headings | **Easy Table of Contents** |
 | **Reviews Schema** | Outputs `Product` & `AggregateRating` JSON-LD | **Business Reviews Bundle** |
 | **Related Translation** | Links translated pages & outputs `hreflang` tags | **WPML** *(Requires site restructuring)* |
+
+<img width="161" height="222" alt="image" src="https://github.com/user-attachments/assets/aaf87f11-b168-49d5-a293-20ce6de6914a" />
+
 
 ## Feature Breakdown
 
@@ -25,7 +26,6 @@
 
 <img width="1918" height="1636" alt="image" src="https://github.com/user-attachments/assets/d6fd9c16-a668-46b9-b996-34d0c2ba052b" />
 <img width="1388" height="753" alt="image" src="https://github.com/user-attachments/assets/fc64cc54-083b-47a6-baec-10d1391a1f39" />
-
 
 </details>
 
