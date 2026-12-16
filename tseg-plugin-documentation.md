@@ -2,7 +2,7 @@
 
 ## Quick-Reference Summary
 
-| Feature | Brief Description | Recommended Alternative |
+| Feature | Brief Description | Alternative |
 | :--- | :--- | :--- |
 | **Schema** | Injects global or page-specific JSON-LD schema | **Yoast SEO** + **HFCM** |
 | **Phone Numbers** | Displays consistent & siloed numbers for CallRail | *Custom Snippet (Required)* |
