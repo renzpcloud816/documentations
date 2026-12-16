@@ -1,5 +1,7 @@
 # TSEG Plugin — Feature Overview & Alternatives
 
+<img width="161" height="222" alt="image" src="https://github.com/user-attachments/assets/aaf87f11-b168-49d5-a293-20ce6de6914a" />
+
 ## Quick-Reference Summary
 
 | Feature | Brief Description | Recommended Alternative |
@@ -12,8 +14,6 @@
 | **Related Translation** | Links translated pages & outputs `hreflang` tags | **WPML** *(Requires site restructuring)* |
 
 ## Feature Breakdown
-
-<img width="161" height="222" alt="image" src="https://github.com/user-attachments/assets/aaf87f11-b168-49d5-a293-20ce6de6914a" />
 
 ### 1. Schema
 - **What it does:** Adds JSON-LD structured data globally across the site or overrides it with page-specific schema (including parent-to-child cascading and auto-generated `WebPage` schema).
