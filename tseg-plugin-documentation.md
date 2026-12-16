@@ -1,8 +1,5 @@
 # TSEG Plugin — Feature Overview & Alternatives
 
-> [!NOTE]
-> **Global Dependency:** This plugin requires **Advanced Custom Fields (ACF) Pro** to register and display all admin options pages and page-level metaboxes.
-
 ## Quick-Reference Summary
 
 | Feature | Shortcode / Output | Recommended Alternative |
