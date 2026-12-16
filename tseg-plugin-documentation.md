@@ -64,7 +64,7 @@
 <summary><strong>📸 <u>View Screenshots</u></strong></summary>
 <br>
 
-![Social Scripts Settings Screenshot](screenshots/social-scripts.png)
+<img width="1918" height="695" alt="image" src="https://github.com/user-attachments/assets/3c14d679-c689-4da6-bcb7-cf46696ab0b2" />
 
 </details>
 
@@ -83,7 +83,7 @@
 <summary><strong>📸 <u>View Screenshots</u></strong></summary>
 <br>
 
-![Table of Contents Settings Screenshot](screenshots/table-of-contents.png)
+<img width="1885" height="626" alt="image" src="https://github.com/user-attachments/assets/df70da86-8972-4544-9eb5-17dfbb4d1c1d" />
 
 </details>
 
@@ -97,7 +97,7 @@
 <summary><strong>📸 <u>View Screenshots</u></strong></summary>
 <br>
 
-![Reviews Schema Settings Screenshot](screenshots/reviews-schema.png)
+<img width="1770" height="508" alt="image" src="https://github.com/user-attachments/assets/a8b1c413-4eaf-4d43-aac4-82ed1696beb6" />
 
 </details>
 
@@ -111,6 +111,7 @@
 <summary><strong>📸 <u>View Screenshots</u></strong></summary>
 <br>
 
-![Related Translation Metabox Screenshot](screenshots/related-translation.png)
+<img width="1764" height="438" alt="image" src="https://github.com/user-attachments/assets/1081a027-5463-4c97-b10b-1a6a134d6ca0" />
+
 
 </details>
