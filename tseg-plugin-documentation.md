@@ -2,14 +2,14 @@
 
 ## Quick-Reference Summary
 
-| Feature | Shortcode / Output | Recommended Alternative |
+| Feature | Brief Description | Recommended Alternative |
 | :--- | :--- | :--- |
-| **Schema** | JSON-LD (`wp_footer`) | **Yoast SEO** + **HFCM** |
-| **Phone Numbers** | `[phone-number]`, `[firm-name]` | *Custom Snippet (Required)* |
-| **Social Scripts** | Header/Footer scripts & `og:image` | **HFCM** + **Yoast SEO** |
-| **Table of Contents** | `[dynamic-toc]` | **Easy Table of Contents** |
-| **Reviews Schema** | `Product` + `AggregateRating` JSON-LD | **Business Reviews Bundle** |
-| **Related Translation** | `<link rel="alternate" hreflang="...">` | **WPML** *(Requires site restructuring)* |
+| **Schema** | Injects global or page-specific JSON-LD schema | **Yoast SEO** + **HFCM** |
+| **Phone Numbers** | Displays consistent & siloed numbers for CallRail | *Custom Snippet (Required)* |
+| **Social Scripts** | Injects header/footer scripts & social share images | **HFCM** + **Yoast SEO** |
+| **Table of Contents** | Generates an accordion TOC from `H2`/`H3` headings | **Easy Table of Contents** |
+| **Reviews Schema** | Outputs `Product` & `AggregateRating` JSON-LD | **Business Reviews Bundle** |
+| **Related Translation** | Links translated pages & outputs `hreflang` tags | **WPML** *(Requires site restructuring)* |
 
 ## Feature Breakdown
 
